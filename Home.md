@@ -1,27 +1,27 @@
 Welcome to the Shvaas wiki!
-# Function requirements
+# Functional requirements
 - Design ultra low power air quality and environment monitoring sensor
     - Air quality Sensors to consider using
-        - [ ] CO2 also requires atmospheric pressure sensor
-        - [ ] VOC
-        - [ ] Particulate matter
+        - [x] CO2 also requires atmospheric pressure sensor
+        - [x] VOC
+        - [x] Particulate matter
     - Environment sensors
-        - [ ] Motion sensor
-        - [ ] Light sensor
-        - [ ] Temperature Humidity sensor
+        - [x] Motion sensor
+        - [x] Light sensor
+        - [x] Temperature Humidity sensor
         - [ ] Microphone for sound pressure meter
 
 - Power source
    - [ ] 3 x AA batteries
-   - [ ] Li-Ion battery prismatic or 18650
+   - [x] Li-Ion battery prismatic or 18650
    - [ ] Solar or ambient light as alternate power source for charging
-   - [ ] USB-C external powered
+   - [x] USB-C external powered
 
 - Display, LEDs and buttons options
-   - [ ] e-paper display
+   - [x] e-paper display
    - [ ] TFT color display
-   - [ ] LEDs for system status Bi-color
-   - [ ] Push button for soft reset
+   - [x] LEDs for system status Bi-color
+   - [x] Push button for soft reset
 
 - Minimalistic design
     - [ ] Easy to mount and remove
