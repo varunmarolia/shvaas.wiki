@@ -25,10 +25,10 @@ Welcome to the Shvaas wiki!
 
 - Minimalistic design
     - [ ] Easy to mount and remove
-        - [ ] Three part design top, back and mounting clip
-        - [ ] Tape mount or screw mount or both ?
+        - [x] Three part design top, back and mounting clip
+        - [x] Tape mount or screw mount or both. Going with both
 - Assembly type 
-    - [ ] screw based assembly
+    - [x] screw based assembly
     - [ ] snap fit assembly 
 
 # Electronic design requirements
