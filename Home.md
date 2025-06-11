@@ -32,4 +32,18 @@ Welcome to the Shvaas wiki!
     - [ ] snap fit assembly 
 
 # Electronic design requirements
+- Board design
+  - [ ] single board
+  - [ ] Two or more boards 
+- Connectors and cable mange
+  - [ ] USB-C for power and battery charging management
+  - [ ] PM sensor cable
+  - [ ] SWD/debug 2 x 5 box header
+
 # Mechanical design requirements
+ - [ ] USB-C cable management in case of powered design else port access for Li-ion battery charging 
+ - [ ] Ventilations for PM 2.5 and CO2 sensor
+ - [ ] Atmospheric access for Light, temp/humidity, VOC and Microphone sensor
+ - [ ] Lens for Light sensor
+ - [ ] device mounting method
+ - [ ] Clean display install 
