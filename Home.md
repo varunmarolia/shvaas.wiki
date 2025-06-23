@@ -44,8 +44,8 @@ Since this will be a battery operated device it must be as low power as possible
 |Light   | APDS-9250   | 1.7 - 3.6            | 2.51               | 0.13               | 2                   | 4                |                        | one shot mode |
 |T/RH    | SHT4x       | 1.08 - 3.6           | 2.2                | 0.5                | 1                   | 8.3              |                        | one shot mode |
 |Motion  | EKMB1310113K| 2.3 - 4.0            | 6                  | 0.006              | 6                   | 0                |                        | 10 second warm up time|
-|Particulate Matter| SPS30       | 4.5 - 5.5            | 65                 | 80                 | 50                  | 1000             |                        | 8 seconds start-up time, 1Hz sample rate, poll every 5 minutes|
-|Sound level| ?        |                      | ?                  | ?                  | ?                   | ?                |                        | 1 second sample, A-weighing dbA output|
+|Particulate Matter| SPS30       | 4.5 - 5.5  | 65                 | 80                 | 50                  | 1000             |                        | 8 seconds start-up time, 1Hz sample rate, poll every 5 minutes|
+|Sound level| MMICT5848-00-012 | 1.62 - 1.98  | 310                | 310                | 120                 | 1000             |                        | 1 second sample, A-weighing dbA output, Class 2 (20Hz to 16KHz) IEC61672|
 
 - Board design
   - [ ] single board
